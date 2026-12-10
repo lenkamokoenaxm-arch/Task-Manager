@@ -1,6 +1,8 @@
 # Task Manager (Python)
 
 A simple command-line Task Manager built with Python. It allows users to create, view, update, and delete tasks, with task information stored in a JSON file for persistence between program sessions.
+## Project URL
+https://github.com/lenkamokoenaxm-arch/Task-Manager
 
 ## Features
 
